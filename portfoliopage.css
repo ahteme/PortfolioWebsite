@@ -1,0 +1,269 @@
+@charset "UTF-8";
+
+
+header {
+    height: auto;
+    min-height: 0;
+    padding-bottom: 20px;
+}
+
+p {
+	align-content: stretch;
+	text-align: center;
+	margin: 20px;
+	letter-spacing: 1.05px;
+	
+}
+
+h1 {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+
+.topnav {
+  background-color: midnightblue;
+  overflow: hidden;
+border-radius: 20px;
+
+}
+
+.topnav a {
+  float: left;
+  color: aliceblue;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+font-family: rubik;
+}
+
+.topnav a:hover {
+  background-color: aliceblue;
+  color: cornflowerblue;
+}
+
+
+/*section 1*/
+
+section {
+    padding: 100px 15%;
+}
+
+.hero {
+    min-height: 20px;
+	min-width: 20px;
+    background-color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+	font: rubik;
+	
+}
+
+.section-label,
+.hero-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+	text-align: center;
+	font-family: rubik;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero h1 {
+    color: midnightblue;
+    font-size: 65px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero-content > > p:not(.hero-label) {
+    color: midnightblue;
+    font-size: 15px;
+    line-height: 1.5;
+	text-align: center;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background-color: midnightblue;
+    color: aliceblue;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: .5s ease;
+	font-family: rubik;
+	border-radius: 8px;
+}
+
+.button:hover {
+    background-color: cornflowerblue;
+    color: midnightblue;
+}
+
+
+
+
+/*slideshow*/
+
+.slideshow-container {
+  max-width: 70%;
+  position: relative;
+  margin: 40px auto;
+}
+
+.mySlides {
+  display: none;
+}
+
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: aliceblue;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: aliceblue;
+}
+
+
+.text {
+  color: midnightblue;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+font-family: rubik;
+}
+
+.numbertext {
+  color: midnightblue;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+	font-family: rubik;
+}
+
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: cornflowerblue;
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+.work-button {
+	
+display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background-color: midnightblue;
+    color: aliceblue;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: .5s ease;
+	font-family: rubik;
+	border-radius: 8px;
+}
+
+.work-button:hover {
+	background-color: cornflowerblue;
+	color: midnightblue;
+	
+}
+
+div.gallery {
+  border: 1px solid cornflowerblue;
+}
+
+div.gallery:hover {
+  border: 1px solid midnightblue;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.responsive {
+  padding: 0 6px;
+  float: left;
+  width: 24.99999%;
+}
+
+@media only screen and (max-width:900px) {
+  .responsive {
+    width: 49.99999%;
+    margin: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+    width: 100%;
+  }
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
